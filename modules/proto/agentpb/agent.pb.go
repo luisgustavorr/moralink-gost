@@ -208,6 +208,7 @@ const (
 	APIOwner_TOOLSPHARMA  APIOwner = 3
 	APIOwner_TRIER_CLOUD  APIOwner = 4
 	APIOwner_TRIER_SGF    APIOwner = 5
+	APIOwner_FLEX_DATA    APIOwner = 6
 )
 
 // Enum value maps for APIOwner.
@@ -219,6 +220,7 @@ var (
 		3: "TOOLSPHARMA",
 		4: "TRIER_CLOUD",
 		5: "TRIER_SGF",
+		6: "FLEX_DATA",
 	}
 	APIOwner_value = map[string]int32{
 		"FRONTSYS":     0,
@@ -227,6 +229,7 @@ var (
 		"TOOLSPHARMA":  3,
 		"TRIER_CLOUD":  4,
 		"TRIER_SGF":    5,
+		"FLEX_DATA":    6,
 	}
 )
 
@@ -3289,14 +3292,15 @@ const file_modules_proto_agent_proto_rawDesc = "" +
 	"\x05MSSQL\x10\x03\x12\r\n" +
 	"\tMYSQL_OLD\x10\x04\x12\a\n" +
 	"\x03MDB\x10\x05\x12\v\n" +
-	"\aPARADOX\x10\x06*f\n" +
+	"\aPARADOX\x10\x06*u\n" +
 	"\tAPI_owner\x12\f\n" +
 	"\bFRONTSYS\x10\x00\x12\b\n" +
 	"\x04TRAY\x10\x01\x12\x10\n" +
 	"\fGESTAO_CLICK\x10\x02\x12\x0f\n" +
 	"\vTOOLSPHARMA\x10\x03\x12\x0f\n" +
 	"\vTRIER_CLOUD\x10\x04\x12\r\n" +
-	"\tTRIER_SGF\x10\x05*q\n" +
+	"\tTRIER_SGF\x10\x05\x12\r\n" +
+	"\tFLEX_DATA\x10\x06*q\n" +
 	"\aCommand\x12\x0f\n" +
 	"\vRESTART_APP\x10\x00\x12\x0e\n" +
 	"\n" +
